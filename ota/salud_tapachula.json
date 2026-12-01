@@ -1,0 +1,15 @@
+{
+  "versionCode": 19,
+  "versionName": "2.2.0",
+  "catalogRevision": 3,
+  "publishedAt": "2026-12-01",
+  "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.0/SaludTapachula_v2.2.0.apk",
+  "changelog": "v2.2.0: Boton directo de WhatsApp en clinicas/estudios, chips rapidos de Estudios/Rayos X y Farmacias, historial de 5 busquedas recientes, Nota rapida para el medico con signos vitales e ICE, reporte en sevillalabs.qd.je y 11 idiomas actualizados.",
+  "avisos": [
+    {
+      "titulo": "Prevencion permanente contra Dengue en Tapachula",
+      "detalle": "Si presentas fiebre alta, dolor detras de los ojos o dolor abdominal, evita automedicarte y acude a tu Centro de Salud Urbano o al Hospital General.",
+      "vigencia": "Distrito VII · Tapachula"
+    }
+  ]
+}
