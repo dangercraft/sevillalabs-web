@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SevillaLabs — Aplicaciones, Bitácora y Versiones</title>
+  <meta name="description" content="Hub oficial de SevillaLabs (sevillalabs.qd.je): catálogo de aplicaciones, bitácora de desarrollo y respaldo histórico de versiones.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Pantalla de acceso privado -->
+  <div id="gate" class="gate-overlay">
+    <div class="gate-card">
+      <span class="gate-badge">🔒 Acceso Privado · SevillaLabs</span>
+      <h1>sevillalabs.qd.je</h1>
+      <p>Ingresa usuario y contraseña para consultar el catálogo de aplicaciones, bitácora técnica y respaldo de versiones.</p>
+      <form id="gateForm">
+        <div class="field">
+          <label for="gateUser">Usuario</label>
+          <input id="gateUser" type="text" autocomplete="username" required placeholder="Usuario">
+        </div>
+        <div class="field">
+          <label for="gatePass">Contraseña</label>
+          <input id="gatePass" type="password" autocomplete="current-password" required placeholder="••••••••">
+        </div>
+        <button class="btn btn-primary btn-full" type="submit">Entrar a SevillaLabs</button>
+        <div id="gateError" class="error-msg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contenido principal del Hub -->
+  <div id="app" class="hidden">
+    <header>
+      <div class="container nav">
+        <a class="brand" href="#inicio">
+          <span class="brand-dot">SL</span>
+          <span>SevillaLabs <small style="font-weight:500;color:var(--muted);font-size:13px;">sevillalabs.qd.je</small></span>
+        </a>
+        <nav class="nav-links">
+          <a href="#apps">Aplicaciones</a>
+          <a href="#devlog">Cómo se hicieron</a>
+          <a href="#versiones">Versiones</a>
+          <a href="#reportar">Reportar cambio</a>
+          <button id="themeToggle" class="btn btn-outline" type="button">🌙 Modo oscuro</button>
+          <button id="logoutBtn" class="btn btn-soft" type="button">Salir</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="inicio" class="hero">
+        <div class="hero-box">
+          <span class="pill pill-green">Laboratorio de Software · Tapachula, Chiapas</span>
+          <h2>Aplicaciones útiles, ligeras y listas para funcionar incluso sin internet.</h2>
+          <p>
+            Bienvenido a <strong>SevillaLabs</strong>. Aquí se concentran nuestras aplicaciones comunitarias y de utilidad, su proceso de ingeniería paso a paso y el respaldo organizado de todas sus versiones.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.0/SaludTapachula_v2.2.0.apk" target="_blank" rel="noopener">
+              ⬇️ Descargar Salud Tapachula v2.2.0
+            </a>
+            <a class="btn btn-outline" href="#versiones">Ver todas las versiones</a>
+            <a class="btn btn-outline" href="./ota/salud_tapachula.json" target="_blank" rel="noopener">JSON OTA</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección 1: Aplicaciones -->
+      <section id="apps">
+        <div class="section-head">
+          <h3>📱 Aplicaciones por Sección</h3>
+          <span>Software comunitario y utilidades</span>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div class="pills">
+              <span class="pill pill-green">Salud y Comunidad</span>
+              <span class="pill">Android 8.0+</span>
+              <span class="pill">v2.2.0 · ~3 MB</span>
+            </div>
+            <h4>🏥 Salud Tapachula</h4>
+            <p>
+              Red médica de Tapachula y el Soconusco: 82 centros verificados (hospitales 24h, IMSS/ISSSTE/ISSTECH, laboratorios y rayos X, dentales, especialistas, farmacias y salud animal), mapa offline OSMDroid, 26 guías de síntomas offline + búsqueda en línea vía MedlinePlus NIH/Wikipedia, Cartilla Digital con OCR, Smartwatch Health Connect, alarmas de medicinas, QR ICE y 130+ idiomas.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.0/SaludTapachula_v2.2.0.apk" target="_blank" rel="noopener">Descargar APK</a>
+              <a class="btn btn-outline" href="https://github.com/dangercraft/SaludTapachula" target="_blank" rel="noopener">Código en GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="pills">
+              <span class="pill">Salud Regional</span>
+              <span class="pill">Archivo Local</span>
+            </div>
+            <h4>🌿 Salud Tuzantán</h4>
+            <p>
+              Proyecto hermano enfocado en unidades médicas y orientación comunitaria para Tuzantán, Chiapas. Respaldado en archivo histórico para futuras actualizaciones e integración con la plataforma SevillaLabs.
+            </p>
+            <div class="hero-actions">
+              <span class="pill">Respaldo en neko-void / SD compartida</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="pills">
+              <span class="pill pill-green">Próximamente</span>
+              <span class="pill">Web + Móvil</span>
+            </div>
+            <h4>🚀 Espacio para Nuevos Proyectos</h4>
+            <p>
+              Todas las futuras herramientas públicas y comunitarias de SevillaLabs se publicarán aquí con ficha técnica, guía de uso, descargas verificadas por SHA-256 y canal de actualizaciones OTA.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Sección 2: Cómo se hicieron / Cómo se van haciendo -->
+      <section id="devlog">
+        <div class="section-head">
+          <h3>🛠️ Cómo se hicieron y cómo se van haciendo</h3>
+          <span>Bitácora técnica de Salud Tapachula</span>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <small>Fase 1 · v1.0.0 – v1.2.0 · Base verificada y OTA</small>
+            <h4>Datos reales en campo, Apple HIG + Material 3 y actualizaciones en caliente</h4>
+            <p>
+              Se diseñó una interfaz limpia con modo claro/oscuro, mapa OpenStreetMap (OSMDroid) sin bloat de dependencias y un sistema OTA JSON capaz de actualizar clínicas y avisos sanitarios sin reinstalar el APK. En v1.0.1 se corrigió el ciclo de vida de <code>MapView</code> (<code>setDestroyMode(false)</code> y <code>onRelease</code>) para eliminar cierres al volver al mapa.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <small>Fase 2 · v1.3.0 – v1.6.0 · Uso diario y 130+ idiomas</small>
+            <h4>Expediente familiar, alarmas exactas, SOS GPS y paquetes de idioma ligeros</h4>
+            <p>
+              Se agregaron GPS/horarios en vivo, alarmas con contador de pastillas y bitácora, álbum privado de recetas, primeros auxilios offline, perfiles familiares y descarga de idiomas bajo demanda (~35 KB) sin inflar el APK.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <small>Fase 3 · v1.7.0 – v1.9.0 · Smartwatch, OCR, R8 (-72%) y Orientador Médico</small>
+            <h4>Integración clínica avanzada en menos de 3 MB</h4>
+            <p>
+              Se integró Google Health Connect, escáner OCR offline para la Cartilla Nacional de Salud, tarjeta de emergencia con código QR, y se activó R8 (<code>isMinifyEnabled</code> + <code>isShrinkResources</code>) reduciendo el APK de 10.57 MB a 2.90 MB. En v1.9.0 nació el Orientador Médico Previo (qué podría ser, qué hacer antes y señales de alarma).
+            </p>
+          </div>
+          <div class="timeline-item">
+            <small>Fase 4 · v2.0.0 – v2.2.0 · 82 Unidades, Búsqueda Online y SevillaLabs</small>
+            <h4>Relevancia inteligente para Rayos X, MedlinePlus NIH y conexión directa</h4>
+            <p>
+              El directorio creció a 82 unidades sumando laboratorios, dentales y 27 especialistas. Se creó un motor de puntuación por relevancia para que búsquedas como <code>rayos x</code> prioricen laboratorios, se conectó búsqueda médica en línea gratuita vía MedlinePlus NIH y Wikipedia, WhatsApp directo, historial reciente y nota rápida para el médico.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección 3: Respaldo de Versiones -->
+      <section id="versiones">
+        <div class="section-head">
+          <h3>📦 Respaldo de Todas las Versiones</h3>
+          <span>Sincronizado con GitHub Releases y neko-void</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Versión</th>
+                <th>Fecha</th>
+                <th>Peso</th>
+                <th>Cambios clave</th>
+                <th>Descarga / Respaldo</th>
+              </tr>
+            </thead>
+            <tbody id="versionsBody">
+              <tr><td colspan="5">Cargando historial de versiones...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Sección 4: Reportes de la comunidad -->
+      <section id="reportar">
+        <div class="section-head">
+          <h3>📝 Reportar cambio de unidad o sugerencia</h3>
+          <span>Conectado directo desde Salud Tapachula v2.2.0</span>
+        </div>
+
+        <div class="card">
+          <form id="reportForm">
+            <div class="grid">
+              <div class="field">
+                <label for="repCentro">Unidad médica o clínica</label>
+                <input id="repCentro" type="text" required placeholder="Ej. Centro de Rayos X HV Tapachula">
+              </div>
+              <div class="field">
+                <label for="repMotivo">Motivo del reporte</label>
+                <input id="repMotivo" type="text" required placeholder="Teléfono cambió, horario desactualizado, nuevo centro...">
+              </div>
+            </div>
+            <div class="field">
+              <label for="repDetalle">Información correcta o detalles</label>
+              <textarea id="repDetalle" rows="3" placeholder="Escribe el nuevo teléfono, horario o dirección correcta..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Enviar reporte a SevillaLabs</button>
+            <span id="repStatus" style="margin-left:12px;font-size:13px;color:var(--primary);font-weight:600;"></span>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <span>© 2026 SevillaLabs · <strong>sevillalabs.qd.je</strong></span>
+        <span>Tapachula, Chiapas · Respaldo en GitHub y servidor local <code>neko-void</code></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
