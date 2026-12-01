@@ -1,12 +1,12 @@
 [
   {
-    "version": "2.2.0",
-    "versionCode": 19,
+    "version": "2.2.1",
+    "versionCode": 20,
     "fecha": "2026-12-01",
     "tamano": "~3.0 MB (R8)",
-    "cambios": "Botón directo WhatsApp, chips rápidos de Estudios/Rayos X y Farmacias, historial de 5 búsquedas, Nota rápida para el médico (con ICE y vitales), reporte conectado a sevillalabs.qd.je y 11 idiomas completos.",
-    "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.0/SaludTapachula_v2.2.0.apk",
-    "respaldoNekoVoid": "~/SaludTapachula/APKs/SaludTapachula_v2.2.0.apk"
+    "cambios": "Botón directo WhatsApp, chips rápidos de Estudios/Rayos X y Farmacias, historial de 5 búsquedas, Nota rápida para el médico (con ICE y vitales), reporte conectado a sevillalabs.org y 11 idiomas completos.",
+    "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.1/SaludTapachula_v2.2.1.apk",
+    "respaldoNekoVoid": "~/SaludTapachula/APKs/SaludTapachula_v2.2.1.apk"
   },
   {
     "version": "2.1.0",
