@@ -1,9 +1,9 @@
 const CONFIG = {
   // Cambia a true cuando decidas abrir el sitio al público general (manteniendo /admin protegido en Cloudflare Access)
   PUBLIC_MODE: false,
-  // Hash SHA-256 de "<usuario>:<contrasena>:sevillalabs-qd-je"
+  // Hash SHA-256 de "<usuario>:<contrasena>:sevillalabs-org"
   // Por defecto: usuario "sevillalabs" y contraseña "19551985"
-  CREDENTIAL_HASH: "d551046ce587abcd0503ad0a53f241fb829981bcc94aa0b56bb0e22fd24d09ab",
+  CREDENTIAL_HASH: "9acd645617f30ab7dc9417cdf326dab684efdbceebe9f6a475c2939cec52bec7",
   SESSION_KEY: "sevillalabs_auth_v1",
   THEME_KEY: "sevillalabs_theme"
 };
@@ -53,7 +53,7 @@ async function initAuthGate() {
     errEl.textContent = "";
     const u = document.getElementById("gateUser").value.trim().toLowerCase();
     const p = document.getElementById("gatePass").value;
-    const h = await sha256Hex(`${u}:${p}:sevillalabs-qd-je`);
+    const h = await sha256Hex(`${u}:${p}:sevillalabs-org`);
     if (h === CONFIG.CREDENTIAL_HASH) {
       sessionStorage.setItem(CONFIG.SESSION_KEY, h);
       showMainSite();
@@ -118,7 +118,7 @@ function prefillReportFromUrl() {
       const d = document.getElementById("repDetalle").value.trim();
       const title = encodeURIComponent(`[Reporte de Unidad] ${c || "Centro médico"}`);
       const body = encodeURIComponent(
-        `**Unidad / Centro:** ${c}\n**Motivo:** ${m}\n**Información correcta / detalles:**\n${d}\n\n_Enviado desde sevillalabs.qd.je_`
+        `**Unidad / Centro:** ${c}\n**Motivo:** ${m}\n**Información correcta / detalles:**\n${d}\n\n_Enviado desde sevillalabs.org_`
       );
       window.open(`https://github.com/dangercraft/SaludTapachula/issues/new?title=${title}&body=${body}`, "_blank", "noopener");
       document.getElementById("repStatus").textContent = "Se abrió el formulario en GitHub para registrar tu reporte.";
