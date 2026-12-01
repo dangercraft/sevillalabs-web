@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "2.2.0",
+  "versionCode": 20,
+  "versionName": "2.2.1",
   "catalogRevision": 3,
   "publishedAt": "2026-12-01",
-  "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.0/SaludTapachula_v2.2.0.apk",
-  "changelog": "v2.2.0: Boton directo de WhatsApp en clinicas/estudios, chips rapidos de Estudios/Rayos X y Farmacias, historial de 5 busquedas recientes, Nota rapida para el medico con signos vitales e ICE, reporte en sevillalabs.qd.je y 11 idiomas actualizados.",
+  "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.2.1/SaludTapachula_v2.2.1.apk",
+  "changelog": "v2.2.1: Boton directo de WhatsApp en clinicas/estudios, chips rapidos de Estudios/Rayos X y Farmacias, historial de 5 busquedas recientes, Nota rapida para el medico con signos vitales e ICE, reporte en sevillalabs.org y 11 idiomas actualizados.",
   "avisos": [
     {
       "titulo": "Prevencion permanente contra Dengue en Tapachula",
