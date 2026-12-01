@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Privado — SevillaLabs</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="container" style="padding-top:40px;padding-bottom:48px;">
+    <div class="hero-box">
+      <span class="pill pill-green">🔐 Zona Exclusiva de Administrador</span>
+      <h2>Panel Privado — SevillaLabs</h2>
+      <p>
+        Este apartado no está enlazado en el menú público. Al proteger <code>/admin</code> y <code>camaras.sevillalabs.qd.je</code> con <strong>Cloudflare Zero Trust Access</strong>, solo tú podrás acceder con tu correo o PIN desde cualquier parte del mundo.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://camaras.sevillalabs.qd.je" target="_blank" rel="noopener">📹 Abrir Cámaras Swann (Túnel Permanente)</a>
+        <a class="btn btn-outline" href="../ota/salud_tapachula.json" target="_blank" rel="noopener">📡 Manifiesto OTA Salud Tapachula</a>
+        <a class="btn btn-outline" href="../index.html">⬅ Volver a SevillaLabs</a>
+      </div>
+    </div>
+
+    <section>
+      <div class="grid">
+        <div class="card">
+          <h4>📹 Servicio Permanente de Cámaras (Sin Links que Expiren)</h4>
+          <p>
+            Tu TV Box Steren (<code>192.168.1.169:8080</code>) ya ejecuta Caddy + go2rtc conectado al DVR Swann (<code>192.168.1.64</code>). Con un <strong>Túnel Nombrado de Cloudflare</strong> apuntando a <code>camaras.sevillalabs.qd.je</code>, el enlace jamás cambia ni caduca.
+          </p>
+        </div>
+        <div class="card">
+          <h4>💾 Respaldo Local en Red (neko-void)</h4>
+          <p>
+            Ruta Samba en red local: <code>\\192.168.1.68\CompartidaRed</code> y <code>\\192.168.1.68\SaludTapachula</code> (usuario <code>ajrs-desktop</code>).
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
