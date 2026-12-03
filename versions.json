@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.3.0",
+    "versionCode": 21,
+    "fecha": "2026-12-03",
+    "tamano": "3.03 MB (R8)",
+    "cambios": "Monitor de sismos (SSN/USGS/EMSC) con alertas y botón Estoy bien, Clima de Salud Tapachula, Urgencias 24h en 1 toque, Agenda de citas médicas, Resumen Clínico en PDF, Mochila SOS, 4 guías regionales nuevas y fix de precisión en búsqueda de síntomas (12/12 tests).",
+    "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.3.0/SaludTapachula_v2.3.0.apk",
+    "respaldoNekoVoid": "~/SaludTapachula/APKs/SaludTapachula_v2.3.0.apk"
+  },
+  {
     "version": "2.2.1",
     "versionCode": 20,
     "fecha": "2026-12-01",
