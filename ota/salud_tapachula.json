@@ -1,14 +1,14 @@
 {
-  "versionCode": 21,
-  "versionName": "2.3.0",
-  "catalogRevision": 3,
-  "publishedAt": "2026-12-03",
-  "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.3.0/SaludTapachula_v2.3.0.apk",
-  "changelog": "v2.3.0: Monitor de Sismos (SSN/USGS/EMSC) con alertas y boton Estoy bien, Clima de Salud, Urgencias 24h en 1 toque, Agenda de Citas Medicas, Resumen Clinico PDF, Mochila SOS, 4 guias nuevas y busqueda de sintomas sin falsos positivos.",
+  "versionCode": 22,
+  "versionName": "2.4.0",
+  "catalogRevision": 4,
+  "publishedAt": "2026-12-18",
+  "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.4.0/SaludTapachula_v2.4.0.apk",
+  "changelog": "v2.4.0: Primeros Auxilios Activo (metronomo RCP 110 BPM, cronometro de convulsiones y lectura TTS), tarjeta ICE para pantalla de bloqueo, descarga offline de mapa + 6 Refugios de Proteccion Civil (88 puntos), guia Frontera Sur sin documentos, Vida Suero Oral y checklist semanal de Dengue, Esquema Nacional de Vacunacion MX por edad, SpO2 y Peso/IMC, adherencia 7d en PDF, Modo Cuidador WhatsApp, bloqueo biometrico para Mi Salud, Backup JSON v2, Widget con boton ICE/citas y portal publico en sevillaprojects.com.",
   "avisos": [
     {
       "titulo": "Prevencion permanente contra Dengue en Tapachula",
-      "detalle": "Si presentas fiebre alta, dolor detras de los ojos o dolor abdominal, evita automedicarte y acude a tu Centro de Salud Urbano o al Hospital General.",
+      "detalle": "Usa el nuevo checklist semanal Lava, Tapa, Voltea y Tira en la seccion de Prevencion. Si presentas fiebre alta o dolor detras de los ojos, evita automedicarte y acude a tu Centro de Salud Urbano o al Hospital General.",
       "vigencia": "Distrito VII · Tapachula"
     }
   ]
