@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.4.0",
+    "versionCode": 22,
+    "fecha": "2026-12-18",
+    "tamano": "3.07 MB (R8)",
+    "cambios": "Primeros Auxilios Activo (metrónomo RCP 110 BPM, cronómetro de convulsiones y lectura en voz alta TTS), tarjeta ICE para pantalla de bloqueo, descarga offline del mapa de Tapachula + 6 Refugios de Protección Civil (88 puntos), guía Frontera Sur, Vida Suero Oral y checklist semanal de Dengue, Esquema Nacional de Vacunación MX, SpO2 y Peso/IMC, adherencia en PDF, Modo Cuidador, bloqueo biométrico para Mi Salud, Backup JSON v2, Widget ICE/citas y portal público en sevillaprojects.com.",
+    "apkUrl": "https://github.com/dangercraft/SaludTapachula/releases/download/v2.4.0/SaludTapachula_v2.4.0.apk",
+    "respaldoNekoVoid": "~/SaludTapachula/APKs/SaludTapachula_v2.4.0.apk"
+  },
+  {
     "version": "2.3.0",
     "versionCode": 21,
     "fecha": "2026-12-03",
